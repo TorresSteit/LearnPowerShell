@@ -1,0 +1,6 @@
+# секреты и рабочие данные — не в git
+config.psd1
+computers.txt
+reports/
+.venv/
+.idea/workspace.xml
